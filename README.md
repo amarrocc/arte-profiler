@@ -319,6 +319,12 @@ arte-profiler requires the following dependencies:
 
 Dependencies are installed automatically; see [`pyproject.toml`](pyproject.toml) for version requirements.
 
+## Related publication
+
+For a description of Arte-Profiler and its methodology, see:
+
+Alessandra Marrocchesi, Robert G. Erdmann, and Douglas Peterson. “Arte-Profiler: An Open-Source Tool for Color Profiling and Accuracy Assessment in Cultural Heritage Photography”. In: *Cultural Heritage Analysis for New Generations*. Edited by Christian Degrigny, Sony George, and Jon Y. Hardeberg. Routledge, 2026, pp. 139–154. [doi: 10.4324/9781003441366-11](https://doi.org/10.4324/9781003441366-11).
+
 ## License
 
 arte-profiler is released under **GNU General Public License**. See `LICENSE` for details.
