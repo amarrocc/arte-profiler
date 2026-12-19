@@ -58,7 +58,10 @@ target. Arte-Profiler does not convert reference values from other white points.
 Use a terminal on macOS or Linux, or PowerShell on Windows. These steps work with or without
 an existing Python installation: uv provides Python 3.11 and manages a virtual
 environment for this repository, without requiring a separate Python installation.
-ArgyllCMS is bundled; on Apple Silicon Macs, its executables require Rosetta 2.
+ArgyllCMS 3.5.0 is bundled for macOS, Windows x86-64, and Linux x86-64.
+On macOS, Arte-Profiler selects native Intel or Apple Silicon tools automatically,
+including when Python runs under Rosetta. The Apple Silicon tools require macOS
+11 or later and run without Rosetta.
 On managed computers, consult IT if security policies block installation or execution.
 
 1. **Install uv** using the [official installation instructions](https://docs.astral.sh/uv/getting-started/installation/).

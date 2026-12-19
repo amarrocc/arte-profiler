@@ -87,9 +87,28 @@ def generate_logger(output_folder: Path, name: Optional[str] = None) -> tuple[lo
     return logger, command_logger
 
 
+def _macos_architecture() -> str:
+    """Use native Mac tools, including when Python itself runs under Rosetta."""
+    machine = platform.machine().lower()
+    if machine in ("arm64", "aarch64"):
+        return "arm64"
+    if machine in ("x86_64", "amd64"):
+        try:
+            translated = subprocess.run(
+                ["/usr/sbin/sysctl", "-in", "sysctl.proc_translated"],
+                capture_output=True, text=True, timeout=5, check=False,
+            )
+        except (OSError, subprocess.TimeoutExpired):
+            return "x86_64"
+        if translated.returncode == 0 and translated.stdout.strip() == "1":
+            return "arm64"
+        return "x86_64"
+    raise OSError(f"Unsupported macOS architecture: {machine}")
+
+
 def get_argyll_bin_path() -> str:
     """
-    Determine the path to the ArgyllCMS `bin` directory based on the current platform.
+    Locate bundled ArgyllCMS 3.5.0 for the OS and native Mac architecture.
 
     Returns
     -------
@@ -99,15 +118,16 @@ def get_argyll_bin_path() -> str:
     Raises
     ------
     OSError
-        If the platform is not supported.
+        If the OS or Mac architecture is not supported.
     """
-    # base_path = Path(__file__).parents[2] / "tools/argyllcms_v3.3.0"
     base_path = (
-        importlib.resources.files("arte_profiler") / "tools" / "argyllcms_v3.3.0"
+        importlib.resources.files("arte_profiler") / "tools" / "argyllcms_v3.5.0"
     )
     system = platform.system().lower()
 
     if "darwin" in system:  # macOS
+        if _macos_architecture() == "arm64":
+            return str(base_path / "macos" / "arm64" / "bin")
         return str(base_path / "macos" / "bin")
     elif "linux" in system:  # Linux
         return str(base_path / "linux" / "bin")

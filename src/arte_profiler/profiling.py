@@ -57,7 +57,7 @@ GUIDELINES_BASE_PATH = importlib.resources.files("arte_profiler") / "data" / "gu
 
 OPS = {"<": op.lt, "<=": op.le, ">": op.gt, ">=": op.ge}
 
-# Supported input-profile options in the bundled ArgyllCMS colprof 3.3.0.
+# Supported input-profile options in the bundled ArgyllCMS colprof 3.5.0.
 PROFILE_ALGORITHMS = ("g", "s", "m", "l", "x")
 PROFILE_COMPLEXITIES = ("l", "m", "h")
 

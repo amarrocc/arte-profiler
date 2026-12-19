@@ -1,0 +1,46 @@
+{
+  "version": "3.5.0",
+  "note": "Upstream icclu reports its own version as V3.2.0 in the 3.5.0 distributions.",
+  "archives": [
+    {
+      "url": "https://www.argyllcms.com/Argyll_V3.5.0_osx10.6_x86_64_bin.tgz",
+      "sha256": "69fcab29d555890434e90c91f7a2b86f0a21551f194dd816a8681d0f7e99a01d",
+      "destination": "macos",
+      "tools": {
+        "scanin": "174e1175ab575acd45e1fdc4f09594f04c47a89cd07548fc2938e5924c45bd91",
+        "colprof": "3790805b4ecf33cb731678056da371114df9d20707bbe9d3545c42ea5ffcf3d6",
+        "icclu": "f6a68e87b8fde5ea64960c1b9621dfb16b30af69017aff168bcfa4406d39ef5f"
+      }
+    },
+    {
+      "url": "https://www.argyllcms.com/Argyll_V3.5.0_macOS11_arm64_bin.tgz",
+      "sha256": "b1f27d638ddca054db3f5ff866410d5b36f179770cee5591f116352b1853d957",
+      "destination": "macos/arm64",
+      "tools": {
+        "scanin": "daaa88ade185b24000066f5149d5ed2c49bbe50958a71d2c050786b4d5a74649",
+        "colprof": "32b3b3a2d5e1ae6267a17286508048a08b8b8e715fd107d3a3616fb34726ab26",
+        "icclu": "15490e51f3740acbe86e8b488904651255e22aafc16603204869ffb3ebe2dea0"
+      }
+    },
+    {
+      "url": "https://www.argyllcms.com/Argyll_V3.5.0_win64_exe.zip",
+      "sha256": "c80f78ba30e715079a00a14c2e7c9f533c58e6c8fdbc27f2d32b3d7813f9d132",
+      "destination": "windows",
+      "tools": {
+        "scanin": "481fd196e0bd0b7f8def0a48b7cce7327c4971330f156b6d91c7607a3b1daec7",
+        "colprof": "4e335fa20ce5108ccb42d26af17aa19692a74463dbc24fb253a25b61b217121e",
+        "icclu": "596243d7803bf551bab204110da0e5e31916a660c989ad76de7472e1c2a6cf23"
+      }
+    },
+    {
+      "url": "https://www.argyllcms.com/Argyll_V3.5.0_linux_x86_64_bin.tgz",
+      "sha256": "0d1da052de22396f4141c5ca3ee0c17a434bc142048a327dd86565a9f20d0c13",
+      "destination": "linux",
+      "tools": {
+        "scanin": "17c1807a92d2d1157f69d5765578b7533fa6aee8e1dfe03af632f1ee8419c091",
+        "colprof": "6900df6711ded7821848992cf521913672f812ed1c0f4ef3358f7d9b96bb5f26",
+        "icclu": "a25d73f52302aaa9e4a6e42d5d51f1216d4c5d3d71121c383fb3b83f76b45646"
+      }
+    }
+  ]
+}

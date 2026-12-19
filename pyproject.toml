@@ -40,7 +40,7 @@ where = ["src"]
 [tool.setuptools.package-data]
 "arte_profiler" = [
     "data/targets/**/*",
-    "tools/argyllcms_v3.3.0/**/*",
+    "tools/argyllcms_v3.5.0/**/*",
     "tools/dejavu-sans_font/*",
 ]
 
